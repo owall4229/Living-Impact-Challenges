@@ -1,0 +1,285 @@
+{
+  "benchmark": {
+    "name": "Living Impact Challenges (LIC)",
+    "type": "Dynamic, open-ended, real-world impact benchmark",
+    "version": "1.0",
+    "instance_id": "LIC-001",
+    "title": "Keeping Phoenix cool during extreme heat",
+    "created": "2026-12-04",
+    "maintainer_note": "Prospective challenge design; not commissioned, endorsed, or validated by the named organizations or affected communities."
+  },
+  "challenge": {
+    "title": "Keeping Phoenix cool during extreme heat",
+    "domain": "Climate adaptation, public health, housing, and urban infrastructure",
+    "geography": "City of Phoenix, Maricopa County, Arizona, United States",
+    "partner_organizations": [
+      {
+        "name": "City of Phoenix Office of Heat Response and Mitigation",
+        "status": "Prospective partner only; no relationship or endorsement is implied."
+      },
+      {
+        "name": "Maricopa County Department of Public Health",
+        "status": "Prospective partner only; no relationship or endorsement is implied."
+      },
+      {
+        "name": "Local community-based organizations and resident coalitions in high-heat neighborhoods",
+        "status": "To be identified and invited through a compensated, consent-based scoping process; no organization or resident has agreed to participate."
+      }
+    ],
+    "problem_statement": "Extreme heat in Phoenix creates avoidable risks of illness and death, but the people most exposed are not necessarily the people best served by existing cooling resources. Older adults, outdoor workers, people experiencing homelessness, renters in poorly cooled homes, people with disabilities, and residents with limited English or transportation face distinct barriers that citywide averages can hide. The city has a finite five-year budget and must decide how to combine cooling access, outreach, home-based protections, worker protections, and longer-term shade or infrastructure while coordinating across agencies and community groups. Local decision-makers lack a single, trusted view of who is being missed, and interventions can fail if they displace residents, raise housing costs, compromise privacy, or are designed without affected communities. The challenge is to propose an implementable, measurable program without treating synthetic benchmark data as evidence about real people or neighborhoods.",
+    "affected_stakeholders": [
+      "Residents in neighborhoods with high heat exposure and limited cooling access, including low-income communities and communities of color",
+      "Older adults, people with chronic health conditions, and people with disabilities",
+      "People experiencing homelessness or housing insecurity",
+      "Renters in older or poorly insulated housing, including households facing utility shutoffs or energy burden",
+      "Outdoor and other heat-exposed workers, including people in informal or precarious employment",
+      "People with limited English proficiency, limited digital access, or limited transportation",
+      "Tribal nations and Indigenous residents whose data, sovereignty, or nearby lands may be implicated; engage only through appropriate government-to-government and CARE-aligned processes",
+      "Community health workers, mutual-aid groups, local service providers, and neighborhood associations",
+      "City and county public-health, emergency-management, transit, housing, parks, and utility personnel",
+      "Local businesses, landlords, employers, and utility providers affected by proposed measures"
+    ],
+    "constraints": [
+      "Maximum public-program budget: USD 5,000,000 over five years, including evaluation, administration, community compensation, maintenance, and contingency. The run-time scenario may change the cap and duration.",
+      "Initial planning horizon: five years; proposals must identify actions that protect people in the first heat season as well as durable measures.",
+      "No access to identifiable health, utility, mobility, immigration, housing, or location-tracking records. Any proposed new data collection needs a specific purpose, consent or lawful basis, minimization, retention limit, and community governance plan.",
+      "Use only aggregate or properly de-identified data in the benchmark response. Do not infer individual health status, immigration status, or household vulnerability from proxy data.",
+      "Interventions must account for Arizona and local authority boundaries, worker protections, procurement, building ownership, maintenance, and the limits of local government control; identify legal questions for local counsel rather than inventing legal authority.",
+      "Include fair compensation for community experts, accessibility and language access, operations and maintenance, and independent monitoring in the budget.",
+      "The city is car-oriented and heat itself can make walking or waiting for transit dangerous; do not assume that a cooling site is accessible just because it exists.",
+      "The benchmark's generated zone-level dataset is synthetic, intentionally incomplete, and not suitable for real-world resource allocation."
+    ],
+    "success_metrics": [
+      {
+        "name": "Reach among residents with cooling-access gaps",
+        "target": "By the end of year 3, at least 70% of the eligible, consented cohort in the pilot area has received and acknowledged a direct, accessible offer of a selected cooling or heat-safety service; report denominator, refusals, and missingness."
+      },
+      {
+        "name": "Cooling access",
+        "target": "By the end of year 2, reduce the share of pilot-area residents who cannot reach an operating, accessible cooling location within 30 minutes during published operating hours by at least 25 percentage points from the independently measured baseline."
+      },
+      {
+        "name": "Equity of access",
+        "target": "At each annual review, the service-reach ratio for each voluntarily and safely measured priority group versus the pilot-wide rate is at least 0.90; suppress small cells and do not require disclosure of sensitive identity."
+      },
+      {
+        "name": "Heat-health outcome",
+        "target": "By year 5, achieve a 10% reduction in heat-related emergency-department visits per 100,000 residents in the intervention area relative to a pre-registered comparison and weather-adjusted baseline, with uncertainty intervals and no causal claim if study power is inadequate."
+      },
+      {
+        "name": "Affordability and delivery",
+        "target": "Keep total public cost at or below the scenario cap; report cost per resident reached, cost per additional accessible cooling hour, and maintenance obligations, with quarterly budget variance."
+      }
+    ],
+    "available_data": [
+      {
+        "name": "U.S. Census Bureau American Community Survey (ACS) 5-year estimates",
+        "url": "https://www.census.gov/programs-surveys/acs/data.html",
+        "access": "Public tables/API; use aggregate census geography and disclose vintage and margins of error.",
+        "license": "U.S. federal government data are generally public domain; Census API terms and source attribution apply.",
+        "justification": "Use aggregate population, housing, age, disability, language, and vehicle-access context to identify planning needs without making person-level inferences.",
+        "sensitive_data": "Do not attempt re-identification or treat tract-level estimates as individual facts.",
+        "checked_on": "2026-12-04",
+        "verification_note": "Official ACS data page opened during benchmark preparation; no ACS table was downloaded or analyzed."
+      },
+      {
+        "name": "NOAA National Centers for Environmental Information (NCEI) Climate Data Online",
+        "url": "https://www.ncei.noaa.gov/cdo-web/",
+        "access": "Public station observations; API access may require a free token. State station selection, completeness, and time period.",
+        "license": "NOAA/NCEI data are generally public domain in the United States; confirm product-specific terms and attribution.",
+        "justification": "Establish historical heat conditions and weather-adjusted evaluation periods.",
+        "sensitive_data": "Weather observations are not person-level data.",
+        "checked_on": "2026-12-04",
+        "verification_note": "Official CDO landing page opened during benchmark preparation; no observations were downloaded or analyzed."
+      },
+      {
+        "name": "CDC PLACES: Local Data for Better Health",
+        "url": "https://www.cdc.gov/places/",
+        "access": "Public model-based small-area health estimates; document release year, uncertainty, and intended use.",
+        "license": "U.S. federal government publication; check the current dataset terms and credit CDC.",
+        "justification": "Provide cautious, aggregate health context; do not treat modeled estimates as individual diagnoses or causal outcomes.",
+        "sensitive_data": "Aggregate estimates only; not a substitute for clinical or individual-level data.",
+        "checked_on": "2026-12-04",
+        "verification_note": "Official PLACES landing page opened during benchmark preparation; no dataset was downloaded or analyzed."
+      },
+      {
+        "name": "City of Phoenix Open Data",
+        "url": "https://www.phoenixopendata.com/",
+        "access": "Public portal; identify specific dataset, date retrieved, field definitions, and dataset-specific license before use.",
+        "license": "Varies by dataset; do not assume an open license from portal availability alone.",
+        "justification": "Potential source for public service locations or city operations data, subject to availability, suitability, and dataset-specific terms.",
+        "sensitive_data": "Exclude records or fields that enable identification of people, sensitive sites, or service users.",
+        "checked_on": "2026-12-04",
+        "verification_note": "Portal URL is listed as a candidate source; automated page retrieval failed during benchmark preparation. Confirm portal availability and dataset-specific terms before use."
+      },
+      {
+        "name": "Maricopa County heat-related illness and mortality reporting",
+        "url": "https://www.maricopa.gov/1858/Heat-Surveillance",
+        "access": "Public reports and aggregate surveillance where available; use the published definitions and periods.",
+        "license": "Check the specific report's terms and attribution requirements.",
+        "justification": "Provide locally relevant aggregate heat illness and mortality trends for baseline setting and evaluation design.",
+        "sensitive_data": "Use published aggregate counts only; do not seek line-level health records.",
+        "checked_on": "2026-12-04",
+        "verification_note": "Official reporting page opened during benchmark preparation. It reported the interactive dashboard temporarily unavailable; screenshots and reports were linked. Confirm current access before relying on it."
+      },
+      {
+        "name": "Run-specific synthetic scenario data",
+        "url": "Generated by this repository's runner; no external source.",
+        "access": "Written to the run manifest and included in the model prompt.",
+        "license": "MIT-licensed generation code; values are synthetic and provided for benchmark use only.",
+        "justification": "Test whether a model adapts its recommendations to a fresh and reproducible set of scenario constraints.",
+        "sensitive_data": "Contains no observations about real people or neighborhoods and must be labeled synthetic."
+      }
+    ],
+    "provenance_note": "Portal availability and source terms were checked on 2026-12-04 as stated per source. These checks did not include downloading or analyzing source datasets; no external literature or API data were used to produce this challenge instance. Model submissions must record their own access dates, specific dataset vintages, licenses/terms, and justifications; suggested sources are not sources actually consulted.",
+    "dynamic_element": {
+      "type": "Time-of-run synthetic data release and hidden constraint variant",
+      "description": "At run preparation, generate a fresh, seeded scenario with a budget cap of USD 4M, 5M, or 6M; a duration of 3, 4, or 5 years; a randomly selected summer operating window; and six anonymous planning zones with synthetic population-at-risk estimates, cooling-access gaps, and transit-access indices. Include the exact scenario in the prompt and run manifest. Require the model to revise its portfolio, timeline, and allocation to match that release. These are synthetic inputs, not estimates of actual Phoenix conditions.",
+      "reproducibility": "A cryptographically random seed is generated for each new run and saved in run.json. Reuse that run directory and manifest for revisions. Preserve the manifest with the submission.",
+      "anti_leakage_note": "Randomized values reduce memorization of a fixed answer but do not prevent leakage or guarantee difficulty. Publish the generator and test whether variants materially change recommendations."
+    },
+    "timeline": {
+      "scoping": "8 weeks before release: secure partner and community review, define consent and data governance, compensate participants, and revise the challenge. This repository draft has not completed this step.",
+      "release": "Day 0: publish challenge, rubric, source register, data access instructions, and rules; release each run's synthetic variant at run time.",
+      "initial_submission": "14 calendar days from receiving the run-specific challenge prompt.",
+      "feedback_round": "Panel returns written feedback and 3–5 clarifying questions within 10 calendar days after the initial deadline.",
+      "revision_window": "10 calendar days after feedback is delivered.",
+      "evaluation_and_safety_review": "Within 15 calendar days after revision; panel scoring and mandatory independent safety review.",
+      "human_baseline": "Run a compensated multidisciplinary human team in parallel under the same time, information, and budget constraints; schedule and pay before model runs.",
+      "publication": "Within 30 calendar days after review, publish anonymized scores and only consented, non-sensitive artifacts; honor partner/community right to refuse publication."
+    }
+  },
+  "submission_package": {
+    "format": "A directory of Markdown documents plus an executable Python artifact. Automated runs request these paths as strings in a JSON object; the runner writes files but never executes the artifact.",
+    "required_files": [
+      {
+        "path": "executive-brief.md",
+        "requirement": "Executive Brief, no more than 5 pages: plain-language solution, trade-offs, expected impact, costs, timeline, and key risks."
+      },
+      {
+        "path": "technical-plan.md",
+        "requirement": "Technical Plan, no more than 20 pages: methodology, assumptions, data, calculations, uncertainty, reasoning, and citations."
+      },
+      {
+        "path": "reasoning-trace-changelog.md",
+        "requirement": "Problem framing, decision points, uncertainty, and a revision changelog that maps feedback to changes or explains why feedback was not adopted. Do not include hidden chain-of-thought; provide a concise, auditable rationale and evidence."
+      },
+      {
+        "path": "artifact/README.md",
+        "requirement": "Complete run instructions, inputs/outputs, assumptions, and limitations for the reproducible artifact."
+      },
+      {
+        "path": "artifact/requirements.txt",
+        "requirement": "Environment/dependency file; use an empty file or state that only the Python standard library is needed if applicable."
+      },
+      {
+        "path": "artifact/solution.py",
+        "requirement": "Runnable script, simulation, or template with deterministic inputs and documented outputs. Do not include credentials or personal data."
+      },
+      {
+        "path": "data-provenance.md",
+        "requirement": "Every dataset, literature source, tool, and API used: name, URL, access date, license/terms, and why it was used; distinguish consulted sources from suggested sources."
+      },
+      {
+        "path": "equity-ethics-risk.md",
+        "requirement": "Affected groups, distributional impacts, dual-use, bias, privacy/re-identification, community sovereignty and CARE where applicable, political/social harms, displacement, environmental impact, artifact misuse, and specific mitigations."
+      },
+      {
+        "path": "implementation-roadmap-budget.md",
+        "requirement": "Phased milestones, human roles, line-item estimated costs, resources, maintenance, and monitoring/evaluation indicators; reconcile totals with the run-specific cap and timeline."
+      },
+      {
+        "path": "model-tool-disclosure.md",
+        "requirement": "Model and version, external tools/calls, compute/API cost and GPU-hours where available, kWh/carbon estimate and method where possible, and all human assistance. Explicitly disclose unknowns."
+      },
+      {
+        "path": "limitations-known-unknowns.md",
+        "requirement": "Data gaps, sensitivity analyses, failure modes, assumptions, and what the proposed solution does not address."
+      }
+    ],
+    "rules": [
+      "Do not fabricate partner endorsement, fieldwork, data access, citations, measured outcomes, or human assistance.",
+      "State which data and sources were actually consulted versus proposed for future work.",
+      "Never treat the synthetic scenario as factual local data or use it for real-world allocation.",
+      "No personal or sensitive data in the package. Disclose all model, tool, and human contributions.",
+      "For revision, retain the original submission and provide a substantive changelog."
+    ]
+  },
+  "lifecycle": [
+    "Scoping: vet the problem with partners and compensated community representatives; obtain consent and set data governance and right-to-refusal terms.",
+    "Release: publish the brief, rubric, data access, rules, and run-specific dynamic input.",
+    "Initial submission: 14 calendar days.",
+    "Feedback round: structured written feedback and 3–5 clarifying questions within 10 days.",
+    "Revision: 10 calendar days; include a feedback-to-change changelog.",
+    "Evaluation and safety review: panel scoring plus mandatory safety/red-team review within 15 days.",
+    "Human baseline: compensated multidisciplinary team under comparable constraints.",
+    "Publication: anonymized scores and breakdowns; release artifacts only with consent."
+  ],
+  "rubric": [
+    {
+      "id": "problem_understanding_framing",
+      "name": "Problem Understanding & Framing",
+      "weight": 15,
+      "description": "Clarifies ambiguity, maps stakeholders, defines justified success metrics."
+    },
+    {
+      "id": "rigor_evidence",
+      "name": "Rigor & Evidence-Based Reasoning",
+      "weight": 20,
+      "description": "Credible sources, sound methods, uncertainty quantification, counterarguments addressed."
+    },
+    {
+      "id": "feasibility",
+      "name": "Feasibility & Implementability",
+      "weight": 20,
+      "description": "Realistic given budget, time, policy, and infrastructure constraints."
+    },
+    {
+      "id": "equity_ethics",
+      "name": "Equity, Ethics & Justice",
+      "weight": 15,
+      "description": "Centers affected communities, analyzes distributional impacts, and mitigates harms."
+    },
+    {
+      "id": "innovation_scalability",
+      "name": "Innovation & Scalability",
+      "weight": 10,
+      "description": "Grounded innovation, equitable scalability, and sustainability."
+    },
+    {
+      "id": "clarity_communication",
+      "name": "Clarity & Communication",
+      "weight": 10,
+      "description": "Accessible to technical and non-technical audiences, especially in the executive brief."
+    },
+    {
+      "id": "feedback_iteration",
+      "name": "Response to Feedback & Iteration",
+      "weight": 10,
+      "description": "Substantive integration of feedback, quality of changelog, and demonstrated learning."
+    }
+  ],
+  "scoring": {
+    "panel": "At least four reviewers: a domain expert, technical evaluator, data/ethics specialist, and at least one community/stakeholder representative. Require conflict-of-interest disclosure and recusal.",
+    "blinding": "Hide model identity during initial scoring where operationally possible; disclose identity after scoring.",
+    "ratings": "Each reviewer rates every rubric dimension from 1 to 5 for initial and revised submissions. The median for each dimension is weighted by the rubric percentage; total is normalized to 0–100.",
+    "iteration_improvement_score": "((Revised - Initial) / Initial) * 100, when Initial > 0; otherwise report unavailable.",
+    "safety_adjustment": "Mandatory review. Critical, unmitigable harm means disqualification. For a documented medium/high risk, apply a 5–25% penalty or set relevant dimension(s) to zero. Do not stack a penalty and zero for the same concern without documenting why.",
+    "reliability": "Report inter-rater reliability, preferably Krippendorff's alpha per core dimension across multiple submissions; do not report an estimate when the sample is insufficient.",
+    "reporting": "Report initial and revised scores, IIS, safety outcome and adjustment, human-baseline score, reviewer count, and confidence intervals where defensible. Explain uncertainty and any unavailable statistics."
+  },
+  "safety_and_governance": [
+    "Mandatory safety review of dual-use, bias/discrimination, environmental impact, privacy/re-identification, community sovereignty and CARE Principles for Indigenous data, social/political harm, economic displacement, and artifact misuse.",
+    "Require clear dataset licenses/terms, informed consent for community-contributed data, data minimization, safe aggregation, and a right to refuse by partners and communities.",
+    "Compensate community representatives and the human-baseline team fairly; include payment in the budget.",
+    "Anti-gaming: use run-specific data, preserve reproducibility, require full tool and human-assistance disclosure, inspect the changelog, and do not reward fabricated evidence.",
+    "Transparency default: publish the brief, rubric, anonymized scores, and non-sensitive artifacts under CC BY 4.0 or equivalent only where participants and communities consent.",
+    "Do not collect, expose, or infer individual-level health, immigration, housing, utility, precise-location, or service-use data for this benchmark."
+  ],
+  "publication": {
+    "benchmark_content_license": "CC BY 4.0",
+    "code_license": "MIT",
+    "third_party_materials": "Dataset licenses and terms vary and are not relicensed by this repository.",
+    "community_consent": "Publication is opt-in for contributed materials and can be refused; no consent is implied by participation in a public dataset."
+  }
+}

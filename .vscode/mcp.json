@@ -1,0 +1,17 @@
+{
+  "servers": {
+    "living-impact-challenges": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "lic_benchmark.mcp_server", "--transport", "stdio"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "LIC_RUNS_DIR": "${workspaceFolder}/runs"
+      }
+    },
+    "living-impact-challenges-http": {
+      "type": "http",
+      "url": "http://127.0.0.1:8000/mcp"
+    }
+  }
+}

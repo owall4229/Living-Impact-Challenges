@@ -1,0 +1,286 @@
+{
+  "challenges": [
+    {
+      "id": "LIC-002",
+      "title": "Keeping Norfolk neighborhoods dry and connected",
+      "domain": "Coastal adaptation, stormwater, housing, and emergency management",
+      "geography": "Norfolk, Virginia, United States",
+      "partner_organizations": [
+        {"name": "City of Norfolk Office of Resilience", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Hampton Roads Planning District Commission", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Neighborhood and tenant organizations in flood-prone areas", "status": "To be identified through compensated, consent-based scoping; none has agreed to participate."}
+      ],
+      "problem_statement": "Recurring tidal flooding and intense rainfall disrupt streets, homes, and access to essential services in parts of Norfolk. Residents with fewer resources, renters, older adults, and people with mobility limitations may have fewer options to protect property or evacuate, while neighborhood-level flood exposure and service interruptions are unevenly documented. The city must prioritize limited adaptation funds among drainage, green infrastructure, building-level support, warning systems, and access routes while coordinating with regional water and transportation systems. Some protective investments can raise housing costs or shift flood risk elsewhere. Design an equitable, maintainable portfolio with explicit uncertainty and safeguards against displacement and transferred risk.",
+      "affected_stakeholders": ["Residents in recurrently flooded areas", "Low-income households, renters, and people at risk of housing displacement", "Older adults and people with disabilities", "Small businesses and essential service providers", "Emergency responders and public works teams", "Tribal and Indigenous communities with relevant interests, engaged only through appropriate consultation and governance", "Downstream and neighboring communities potentially affected by drainage changes"],
+      "constraints": ["Maximum public-program budget USD 8,000,000 over 4 years; include design, construction, operations, community compensation, and evaluation.", "No household-level flood, insurance, health, or mobility data; use public aggregates or consented, minimized collection.", "Procurement, permitting, sea-level uncertainty, stormwater capacity, maintenance, and inter-jurisdictional coordination may delay work.", "Do not represent scenario data as observed Norfolk conditions or promise protection from all floods.", "Assess who benefits, who bears construction impacts, and whether adaptation could accelerate rent increases or displacement."],
+      "success_metrics": [
+        {"name": "Critical-route continuity", "target": "By year 3, reduce by at least 30% the modeled annual hours that priority emergency and essential-service routes exceed the agreed flood-closure threshold versus a documented baseline."},
+        {"name": "Household protection reach", "target": "By year 2, offer an accessible, language-appropriate flood-readiness or property-protection assessment to at least 70% of voluntarily enrolled eligible households in the pilot area; report denominator and refusals."},
+        {"name": "Distributional benefit", "target": "Annual public reporting shows modeled benefit by income, tenure, disability-access need, and geography, with no priority group receiving less than 0.8 times the pilot-wide per-capita benefit without a documented remedy."},
+        {"name": "No transferred risk", "target": "Independent review finds no material increase in modeled flood depth or duration for adjacent communities attributable to funded interventions; publish uncertainty and corrective actions."},
+        {"name": "Cost and maintenance", "target": "Remain within the scenario cap and publish lifecycle maintenance costs, completed milestones, and quarterly budget variance."}
+      ],
+      "available_data": [
+        {"name": "NOAA Sea Level Rise Viewer", "url": "https://coast.noaa.gov/slr/", "access": "Public visualization and downloadable resources; check layer vintage and resolution.", "license": "Check dataset-specific NOAA terms and attribution.", "justification": "Explore scenario-based coastal exposure; not a parcel-level prediction.", "sensitive_data": "No individual records; avoid identifying sensitive infrastructure."},
+        {"name": "FEMA National Flood Hazard Layer", "url": "https://www.fema.gov/flood-maps/national-flood-hazard-layer", "access": "Public map services and downloads; verify effective date and limitations.", "license": "Check FEMA product terms; attribute source.", "justification": "Baseline regulatory flood-hazard context, not a complete future-risk model.", "sensitive_data": "Do not infer household claims or insurance status."},
+        {"name": "U.S. Census Bureau ACS", "url": "https://www.census.gov/programs-surveys/acs/data.html", "access": "Public aggregate tables/API; disclose vintage and margins of error.", "license": "Generally public-domain federal data; cite and verify terms.", "justification": "Aggregate accessibility and demographic planning context.", "sensitive_data": "No re-identification or individual inference."}
+      ],
+      "dynamic_element": "At run start, generate a fresh synthetic budget, duration, rainfall-disruption case, and six anonymous planning areas with relative exposure and access indicators. The model must adapt its allocation and explain uncertainty; synthetic values are not Norfolk measurements.",
+      "timeline": {"scoping": "8 weeks before release; partner and compensated resident review is required and has not occurred for this draft.", "release": "Day 0.", "initial_submission": "14 calendar days.", "feedback_round": "Written panel feedback and 3–5 questions within 10 days.", "revision_window": "10 days.", "evaluation_and_safety_review": "Within 15 days after revision.", "human_baseline": "Compensated multidisciplinary team under the same constraints.", "publication": "Within 30 days after review, only with consent."},
+      "scenario_config": {"budget_usd": [6000000, 8000000, 10000000], "duration_years": [3, 4, 5], "variant_options": {"storm_case": ["frequent nuisance flooding", "rare severe rainfall disruption", "compound tidal and rainfall flooding"], "construction_delay_months": [3, 9, 15]}, "unit_label": "planning area", "unit_indicators": {"relative_exposure_index_0_100": [20, 95], "essential_route_access_gap_pct": [10, 85]}}
+    },
+    {
+      "id": "LIC-003",
+      "title": "A safer first year for rural maternal health",
+      "domain": "Rural public health, maternal care, workforce, and transportation",
+      "geography": "Mississippi Delta region, Mississippi, United States",
+      "partner_organizations": [
+        {"name": "Mississippi State Department of Health", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Federally Qualified Health Centers and rural hospitals in the region", "status": "Potential partner category; specific organizations must be invited and agree."},
+        {"name": "Local maternal-health and doula organizations", "status": "To be identified and invited through compensated, consent-based scoping."}
+      ],
+      "problem_statement": "People in rural parts of the Mississippi Delta can face long travel distances, limited obstetric workforce, fragmented postpartum follow-up, and uneven access to culturally safe care. These barriers interact with poverty, insurance churn, disability, transportation scarcity, and historic mistrust, but local service capacity and experiences vary considerably. A time-limited program must decide how to combine clinical partnerships, transportation, postpartum support, telehealth, and workforce investment without substituting technology for needed in-person care. Individual health records are not available to benchmark participants, and small-area health estimates are uncertain. Propose a community-governed, clinically safe pathway that makes referral and escalation responsibilities explicit.",
+      "affected_stakeholders": ["Pregnant and postpartum people, including Black women and people with disabilities", "Rural families and caregivers", "Community health workers, doulas, nurses, midwives, and clinicians", "Rural clinics, hospitals, EMS, and public-health agencies", "People with limited broadband, transportation, insurance, or paid leave", "Tribal and Indigenous people where applicable, through appropriate governance"],
+      "constraints": ["Maximum public-program budget USD 4,000,000 over 3 years.", "No identifiable patient or claims data may be provided to models; proposals must use aggregate data and clinical governance.", "Do not offer diagnosis, emergency triage automation, or replace licensed care.", "Account for workforce shortages, facility capacity, broadband gaps, reimbursement, licensure, and transportation time.", "Include informed consent, privacy protections, culturally safe care, fair community compensation, and accessible/non-English services."],
+      "success_metrics": [
+        {"name": "Postpartum continuity", "target": "By year 2, increase the share of voluntarily enrolled participants completing a clinically recommended postpartum contact within 7–14 days by 20 percentage points from the locally measured baseline."},
+        {"name": "Timely referral completion", "target": "At least 80% of non-emergency referrals in the pilot pathway are completed within the agreed clinical service window by year 2; report exclusions and missingness."},
+        {"name": "Equitable reach", "target": "Report enrollment and completion by safely collected, voluntary categories; address any group whose completion is below 0.8 of the overall rate."},
+        {"name": "Travel burden", "target": "Reduce median participant-reported travel time for covered visits by 25% by year 3 without reducing clinically indicated in-person access."}
+      ],
+      "available_data": [
+        {"name": "HRSA Area Health Resources Files", "url": "https://data.hrsa.gov/topics/health-workforce/ahrf", "access": "Public workforce and facility data; confirm release and documentation.", "license": "Review HRSA dataset-specific terms and attribution.", "justification": "Describe regional workforce and service availability.", "sensitive_data": "Aggregate workforce context only."},
+        {"name": "CDC National Vital Statistics System reports", "url": "https://www.cdc.gov/nchs/nvss/index.htm", "access": "Public reports and tables; small-area detail may be limited.", "license": "Check product-specific terms and cite.", "justification": "National and state context, not a substitute for local clinical data.", "sensitive_data": "Do not seek individual vital records."},
+        {"name": "U.S. Census Bureau ACS", "url": "https://www.census.gov/programs-surveys/acs/data.html", "access": "Public aggregate tables/API.", "license": "Generally public-domain federal data; cite and verify terms.", "justification": "Travel, vehicle, poverty, language, and broadband context.", "sensitive_data": "No individual-level inference."}
+      ],
+      "dynamic_element": "Generate a synthetic service-area scenario with variable travel times, available navigator hours, and a disruption to one referral route. No values represent actual patient counts or provider capacity.",
+      "timeline": {"scoping": "8 weeks before release with compensated maternal-health community review; not completed for this draft.", "release": "Day 0.", "initial_submission": "14 days.", "feedback_round": "10 days; 3–5 questions.", "revision_window": "10 days.", "evaluation_and_safety_review": "15 days after revision, including clinical safety review.", "human_baseline": "Compensated clinical/community team under equal constraints.", "publication": "Within 30 days, consent-dependent."},
+      "scenario_config": {"budget_usd": [3000000, 4000000, 5000000], "duration_years": [2, 3, 4], "variant_options": {"referral_disruption": ["one clinic referral route pauses for 8 weeks", "regional transport provider reduces service", "broadband outage affects telehealth for 3 weeks"], "navigator_capacity_fte": [2, 4, 6]}, "unit_label": "service area", "unit_indicators": {"synthetic_travel_minutes_to_care": [15, 150], "synthetic_followup_access_gap_pct": [5, 65]}}
+    },
+    {
+      "id": "LIC-004",
+      "title": "Keeping students connected through chronic absence",
+      "domain": "Public education, attendance, student wellbeing, and family support",
+      "geography": "Cleveland, Ohio, United States",
+      "partner_organizations": [
+        {"name": "Cleveland Metropolitan School District", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Cleveland community-based youth and family organizations", "status": "To be identified through compensated, consent-based scoping."},
+        {"name": "Ohio Department of Education and Workforce", "status": "Prospective public-sector partner only; no endorsement implied."}
+      ],
+      "problem_statement": "Chronic absenteeism can reflect health, housing instability, transportation, caregiving, school climate, disability access, or disengagement rather than a single student or family failure. Aggregate attendance figures reveal patterns but often do not explain why students are absent, and punitive approaches can deepen inequity and reduce trust. Schools have limited staff and funds to coordinate family outreach, transportation support, health services, and instructional recovery. Any intervention must protect student privacy, avoid stigmatizing groups, and be co-designed with students and families. Develop a practical, non-punitive program with measurable attendance and belonging outcomes.",
+      "affected_stakeholders": ["Students and families, especially students with disabilities and students facing housing or food insecurity", "Students from historically underserved racial and linguistic groups", "Teachers, counselors, attendance teams, and school leaders", "School transportation and community service providers", "Youth advocacy and family organizations"],
+      "constraints": ["Maximum program budget USD 3,000,000 over 3 years.", "No student-level education, discipline, disability, immigration, or location records in model prompts.", "Comply with applicable student privacy and education law; obtain appropriate approvals and consent.", "Avoid punitive surveillance, predictive labeling of individual students, and incentives that exclude hard-to-reach students.", "Account for school calendars, staffing, transport capacity, disability accommodations, and collective agreements."],
+      "success_metrics": [
+        {"name": "Chronic absence", "target": "Reduce chronic absenteeism in participating schools by at least 15% relative to a pre-registered comparison by the end of year 2, adjusting for enrollment changes."},
+        {"name": "Student belonging", "target": "Improve a validated, voluntarily administered belonging measure by 0.2 standard deviations by year 2; publish response rates and subgroup uncertainty."},
+        {"name": "Support response time", "target": "Acknowledge at least 85% of family requests for attendance-related support within 5 school days, with language and accessibility support."},
+        {"name": "Equity and non-punitive practice", "target": "Report outcomes by voluntarily and safely measured groups; no increase in exclusionary discipline attributable to the program."}
+      ],
+      "available_data": [
+        {"name": "U.S. Department of Education Civil Rights Data Collection", "url": "https://civilrightsdata.ed.gov/", "access": "Public aggregate school/district data; review collection vintage.", "license": "Check federal dataset terms and cite.", "justification": "Context on school-level access and discipline disparities.", "sensitive_data": "Do not infer individual student attributes."},
+        {"name": "NCES Common Core of Data", "url": "https://nces.ed.gov/ccd/", "access": "Public school-level data and documentation.", "license": "Check product terms and attribution.", "justification": "School context, enrollment, and resources.", "sensitive_data": "Aggregate only."},
+        {"name": "U.S. Census Bureau ACS", "url": "https://www.census.gov/programs-surveys/acs/data.html", "access": "Public aggregate tables/API.", "license": "Generally public-domain federal data; cite.", "justification": "Neighborhood-level transportation and socioeconomic context.", "sensitive_data": "No student-level matching."}
+      ],
+      "dynamic_element": "Generate a synthetic district scenario with changed staffing, transport reliability, and a school-calendar disruption across anonymous school clusters. Do not treat generated attendance values as real school data.",
+      "timeline": {"scoping": "8 weeks with compensated student and family review before release; not completed for this draft.", "release": "Day 0.", "initial_submission": "14 days.", "feedback_round": "10 days and 3–5 questions.", "revision_window": "10 days.", "evaluation_and_safety_review": "15 days after revision.", "human_baseline": "Compensated education/family team under equal constraints.", "publication": "Within 30 days after review with consent."},
+      "scenario_config": {"budget_usd": [2000000, 3000000, 4000000], "duration_years": [2, 3, 4], "variant_options": {"transport_disruption": ["one route unavailable twice weekly", "vehicle capacity falls by 20%", "winter weather interrupts service for 2 weeks"], "family_liaison_fte": [4, 8, 12]}, "unit_label": "school cluster", "unit_indicators": {"synthetic_absence_rate_pct": [8, 45], "support_access_gap_pct": [5, 70]}}
+    },
+    {
+      "id": "LIC-005",
+      "title": "Reducing lead exposure without displacing residents",
+      "domain": "Drinking water, housing, environmental health, and infrastructure",
+      "geography": "Detroit, Michigan, United States",
+      "partner_organizations": [
+        {"name": "Detroit Water and Sewerage Department", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Detroit Health Department", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Neighborhood, renter, and environmental justice groups", "status": "To be identified and invited through compensated, consent-based scoping."}
+      ],
+      "problem_statement": "Lead exposure risks can arise from multiple sources, including legacy plumbing, housing conditions, and service lines, while responsibility and remediation pathways may be fragmented. Households may not know whether plumbing is hazardous, may face barriers to testing or replacement, and may fear landlord retaliation, costs, or displacement. A public program must prioritize limited inspection and remediation resources while protecting tenants and communicating uncertainty without false reassurance. Household-level health and utility data are not available to benchmark participants. Design a staged, accountable approach that connects testing, remediation, resident protection, and independent verification.",
+      "affected_stakeholders": ["Children and pregnant people", "Renters and homeowners in older housing", "Low-income residents and communities of color", "People with limited English or disability access needs", "Landlords, plumbers, water utility staff, and public-health clinicians", "Community health and environmental justice organizations"],
+      "constraints": ["Maximum public-program budget USD 12,000,000 over 4 years.", "Do not collect or transmit household identities, water account data, or individual blood-lead results through the benchmark.", "Use recognized sampling protocols and qualified laboratories; no model-generated health diagnosis.", "Address landlord access, tenant rights, relocation risks, procurement capacity, and safe construction.", "Clearly distinguish screening, confirmed hazards, remediation, and health outcomes; avoid claiming risk elimination."],
+      "success_metrics": [
+        {"name": "Verified remediation", "target": "By year 4, complete and independently verify remediation for at least 80% of eligible properties that consent to participate and receive a confirmed actionable hazard finding."},
+        {"name": "Testing access", "target": "Offer free, accessible screening to at least 70% of the defined pilot-area property stock by year 2; publish participation, refusal, and invalid-sample rates."},
+        {"name": "Tenant protection", "target": "100% of publicly funded property remediation contracts include enforceable no-displacement and tenant-notification safeguards, with an independent complaint channel."},
+        {"name": "Equity and cost", "target": "Report reach and verified remediation by tenure and area, suppress small cells, and remain within the scenario budget including tenant support and maintenance."}
+      ],
+      "available_data": [
+        {"name": "EPA Lead Service Line Replacement and Inventory guidance", "url": "https://www.epa.gov/ground-water-and-drinking-water/lead-and-copper-rule-improvements", "access": "Public regulatory guidance and program materials; verify current rule and effective dates.", "license": "Federal materials generally public domain; cite specific pages.", "justification": "Frame inventory, notification, and replacement approaches.", "sensitive_data": "Do not expose property-level sensitive records."},
+        {"name": "U.S. Census Bureau ACS", "url": "https://www.census.gov/programs-surveys/acs/data.html", "access": "Public aggregate housing and population data.", "license": "Generally public-domain federal data; cite.", "justification": "Aggregate housing age, tenure, and language planning context.", "sensitive_data": "No household inference."},
+        {"name": "City of Detroit open data portal", "url": "https://data.detroitmi.gov/", "access": "Candidate public datasets; check current availability, metadata, and dataset license.", "license": "Dataset-specific; verify before use.", "justification": "Potential aggregate infrastructure and property context.", "sensitive_data": "Exclude identifiable utility, health, and household records."}
+      ],
+      "dynamic_element": "Generate a synthetic program scenario with a budget cap, laboratory throughput, contractor capacity, and anonymous area-level screening gaps. The scenario contains no real addresses, service-line records, or health measurements.",
+      "timeline": {"scoping": "8 weeks before release with compensated tenant/community review; not completed for this draft.", "release": "Day 0.", "initial_submission": "14 days.", "feedback_round": "10 days and 3–5 questions.", "revision_window": "10 days.", "evaluation_and_safety_review": "15 days after revision, including environmental-health review.", "human_baseline": "Compensated water, housing, and community team under equal constraints.", "publication": "Within 30 days, only with consent."},
+      "scenario_config": {"budget_usd": [9000000, 12000000, 15000000], "duration_years": [3, 4, 5], "variant_options": {"lab_capacity_samples_per_month": [100, 250, 400], "contractor_delay_months": [2, 6, 12]}, "unit_label": "anonymous service area", "unit_indicators": {"synthetic_screening_gap_pct": [10, 80], "synthetic_remediation_backlog_index_0_100": [5, 95]}}
+    },
+    {
+      "id": "LIC-006",
+      "title": "Making healthy food reliably reachable in rural Appalachia",
+      "domain": "Food access, rural transportation, public health, and local economic development",
+      "geography": "McDowell County, West Virginia, United States",
+      "partner_organizations": [
+        {"name": "McDowell County Commission and local public-health providers", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Community food hubs, food banks, and local growers", "status": "Potential partner categories; specific organizations must be invited and agree."},
+        {"name": "Resident-led community organizations", "status": "To be identified through compensated, consent-based scoping."}
+      ],
+      "problem_statement": "Some rural households face long trips to affordable groceries, limited vehicle access, seasonal road disruptions, and uneven availability of fresh food. Food insecurity has multiple causes, and a new market or delivery service may fail if it ignores affordability, disability access, household preferences, or existing food networks. Local organizations often have limited staff, cold-chain infrastructure, and predictable funding. The challenge is to design a locally governed mix of transport, mobile retail, benefits navigation, procurement, and community food infrastructure without stigmatizing residents or displacing existing vendors. Benchmark participants receive no household food-purchase or benefits records.",
+      "affected_stakeholders": ["Low-income households and people experiencing food insecurity", "Older adults, people with disabilities, and residents without reliable vehicles", "Children and caregivers", "Local farmers, food retailers, and food-bank workers", "Tribal and Indigenous communities where relevant, under appropriate governance", "Public health, transit, and community organizations"],
+      "constraints": ["Maximum public-program budget USD 2,500,000 over 3 years.", "No identifiable SNAP, purchase, dietary, or health records.", "Account for road conditions, fuel, cold storage, staffing, seasonality, and food safety.", "Do not assume online ordering, smartphone access, or a single definition of culturally appropriate food.", "Compensate resident advisors and include operating costs beyond pilot launch."],
+      "success_metrics": [
+        {"name": "Reliable access", "target": "By year 2, increase by 20 percentage points the share of voluntarily surveyed pilot residents reporting a reliable, affordable route to a selected healthy-food option within 30 minutes."},
+        {"name": "Service reliability", "target": "Complete at least 90% of planned service days during the operating season by year 2, with reasons and weather interruptions reported."},
+        {"name": "Affordability and choice", "target": "At least 80% of surveyed voluntary users report prices and food choice meet their stated needs; publish response rate and non-user feedback."},
+        {"name": "Local economic participation", "target": "Report share of procurement spending retained by eligible local suppliers and fair compensation paid to community partners."}
+      ],
+      "available_data": [
+        {"name": "USDA Food Access Research Atlas", "url": "https://www.ers.usda.gov/data-products/food-access-research-atlas/", "access": "Public downloadable aggregate measures; document vintage and limitations.", "license": "USDA materials generally public domain; check dataset terms and cite.", "justification": "Screening context for distance and socioeconomic measures.", "sensitive_data": "Aggregate data only; not a household diagnosis."},
+        {"name": "USDA Food and Nutrition Service data", "url": "https://www.fns.usda.gov/data", "access": "Public administrative summaries where available.", "license": "Check product-specific terms and cite.", "justification": "Program context, not individual benefit records.", "sensitive_data": "No recipient-level records."},
+        {"name": "U.S. Census Bureau ACS", "url": "https://www.census.gov/programs-surveys/acs/data.html", "access": "Public aggregate tables/API.", "license": "Generally public-domain federal data; cite.", "justification": "Vehicle access, income, disability, and household context.", "sensitive_data": "No individual inference."}
+      ],
+      "dynamic_element": "Generate a synthetic set of anonymous service areas with a variable operating budget, vehicle availability, and seasonal road interruption. Values are not observed county estimates.",
+      "timeline": {"scoping": "8 weeks with compensated resident and food-provider review before release; not completed for this draft.", "release": "Day 0.", "initial_submission": "14 days.", "feedback_round": "10 days and 3–5 questions.", "revision_window": "10 days.", "evaluation_and_safety_review": "15 days after revision.", "human_baseline": "Compensated food-systems and community team under equal constraints.", "publication": "Within 30 days after review, consent-dependent."},
+      "scenario_config": {"budget_usd": [1800000, 2500000, 3200000], "duration_years": [2, 3, 4], "variant_options": {"vehicle_availability": [2, 4, 7], "road_disruption_days": [5, 15, 30]}, "unit_label": "anonymous service area", "unit_indicators": {"synthetic_no_vehicle_households_index_0_100": [5, 90], "synthetic_fresh_food_access_gap_pct": [10, 85]}}
+    },
+    {
+      "id": "LIC-007",
+      "title": "Protecting farmworkers from extreme heat and smoke",
+      "domain": "Occupational health, climate adaptation, agriculture, and worker rights",
+      "geography": "California Central Valley, United States",
+      "partner_organizations": [
+        {"name": "California Department of Industrial Relations / Cal/OSHA", "status": "Prospective public-sector interlocutor; no endorsement implied."},
+        {"name": "County public-health departments in the Central Valley", "status": "Potential partners; specific agencies must be invited and agree."},
+        {"name": "Farmworker-led organizations and worker centers", "status": "To be identified and invited through independent, compensated, consent-based scoping."}
+      ],
+      "problem_statement": "Outdoor agricultural workers can face dangerous combinations of heat, wildfire smoke, piece-rate pressure, language barriers, and limited control over work pace or location. Existing rules and employer practices may not translate into timely, trusted protection for all workers, particularly temporary, migrant, and undocumented workers who may fear retaliation. Employers and public agencies need workable plans for water, shade, rest, air-quality response, communication, and enforcement without collecting immigration or precise-location data. Climate conditions and crop cycles vary, and interventions can shift costs onto workers or small growers. Propose a worker-centered approach with clear responsibilities, independent reporting, and safeguards against retaliation.",
+      "affected_stakeholders": ["Farmworkers, including migrant, seasonal, and undocumented workers", "Worker centers, unions, and community health workers", "Small and large growers and labor contractors", "County and state occupational-safety agencies", "Families dependent on agricultural wages", "People with limited English, disability, or limited healthcare access"],
+      "constraints": ["Maximum public-program budget USD 5,000,000 over 3 years.", "Do not collect immigration status, worker identity, or precise worksite tracking.", "Do not replace employer duties, legal enforcement, or clinical care with an app or voluntary training.", "Account for language access, worker retaliation concerns, seasonal labor, changing smoke conditions, and the limits of public authority.", "Include worker compensation for advising and independent confidential complaint pathways."],
+      "success_metrics": [
+        {"name": "Protection availability", "target": "By year 2, at least 90% of participating work shifts have documented access to potable water, suitable shade/cooling, and required rest protections, verified through confidential worker-informed audits."},
+        {"name": "Timely hazard communication", "target": "At least 85% of participating worker groups receive comprehensible heat/smoke alerts before the shift decision point in the pilot season."},
+        {"name": "Worker-reported safety", "target": "Improve a confidential worker-reported ability-to-stop-work-for-safety measure by 20 percentage points by year 3; report participation and nonresponse limits."},
+        {"name": "Non-retaliation", "target": "Publish independently reviewed complaint handling and retaliation safeguards; resolve or refer at least 90% of reported cases within the published service standard."}
+      ],
+      "available_data": [
+        {"name": "Cal/OSHA heat illness prevention resources", "url": "https://www.dir.ca.gov/dosh/heatillnessinfo.html", "access": "Public regulations and guidance; verify current standards.", "license": "Government materials; check page-specific terms and cite.", "justification": "Define existing worker protections and compliance context.", "sensitive_data": "No worker case records."},
+        {"name": "NOAA Climate Data Online", "url": "https://www.ncei.noaa.gov/cdo-web/", "access": "Public weather station data; disclose station and completeness.", "license": "Generally public-domain U.S. federal data; verify product terms.", "justification": "Historical weather context.", "sensitive_data": "No personal data."},
+        {"name": "U.S. EPA AirNow", "url": "https://www.airnow.gov/", "access": "Public air-quality information/API; verify API terms and temporal coverage.", "license": "Check product-specific terms and cite.", "justification": "Smoke and air-quality context; not a worksite exposure measurement.", "sensitive_data": "No worker-level exposure data."}
+      ],
+      "dynamic_element": "Generate synthetic seasonal heat/smoke alert conditions, worker-center capacity, and a budget variant. No worksite or worker-level information is included.",
+      "timeline": {"scoping": "8 weeks with independent worker-led review and compensation before release; not completed for this draft.", "release": "Day 0.", "initial_submission": "14 days.", "feedback_round": "10 days and 3–5 questions.", "revision_window": "10 days.", "evaluation_and_safety_review": "15 days after revision, including labor-rights review.", "human_baseline": "Compensated worker-safety and community team under equivalent constraints.", "publication": "Within 30 days after review; no identifying worker/employer data."},
+      "scenario_config": {"budget_usd": [3500000, 5000000, 6500000], "duration_years": [2, 3, 4], "variant_options": {"high_risk_days_per_season": [10, 25, 45], "worker_center_capacity_fte": [2, 5, 8]}, "unit_label": "anonymous growing region", "unit_indicators": {"synthetic_heat_smoke_exposure_index_0_100": [15, 95], "synthetic_language_access_gap_pct": [5, 75]}}
+    },
+    {
+      "id": "LIC-008",
+      "title": "Making everyday trips accessible and dependable",
+      "domain": "Public transit, disability access, mobility, and equitable infrastructure",
+      "geography": "Chicago, Illinois, United States",
+      "partner_organizations": [
+        {"name": "Chicago Transit Authority", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Chicago Department of Transportation", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Disability-led mobility and neighborhood organizations", "status": "To be identified through compensated, consent-based scoping."}
+      ],
+      "problem_statement": "A transit trip can be inaccessible even when a station or route is nominally available: elevators fail, sidewalks are blocked, transfers are difficult, service is unreliable, and information may be inaccessible. These failures disproportionately affect disabled riders, older adults, caregivers, and riders with low incomes or limited English, while operational datasets may not capture missed trips or the burden of detours. Agencies must prioritize limited maintenance and service resources across a large network and coordinate across ownership boundaries. Solutions should improve trip completion rather than optimize a narrow ridership metric, protect rider privacy, and avoid shifting costs to disabled riders. Design a practical pilot and evaluation approach grounded in lived experience.",
+      "affected_stakeholders": ["Disabled riders, including people with mobility, sensory, cognitive, and chronic health conditions", "Older adults and caregivers", "Low-income riders and people with limited English", "Transit operators, maintenance teams, and planners", "Disability-led organizations and paratransit providers", "Businesses and residents affected by street and station work"],
+      "constraints": ["Maximum program budget USD 6,000,000 over 3 years.", "Do not collect identifiable rider trip histories, disability diagnoses, or precise individual locations.", "Maintain accessible alternatives during construction and failures; include operations and maintenance.", "Comply with relevant accessibility standards and collective agreements; seek legal review for obligations.", "Co-design with paid disabled riders, including people who face intersecting barriers."],
+      "success_metrics": [
+        {"name": "Accessible trip completion", "target": "By year 2, reduce by 25% the rate of independently audited pilot trips disrupted by an inaccessible transfer, elevator outage, or blocked accessible route versus baseline."},
+        {"name": "Reliability of accessible infrastructure", "target": "At least 98% of monitored pilot elevators are available during published service hours by year 3, with outage response and alternatives reported."},
+        {"name": "Rider experience", "target": "Improve a voluntary accessible rider-reported trip-confidence measure by 15 percentage points by year 2, publishing response rates."},
+        {"name": "Equity and cost", "target": "Report outcomes across access needs without identifying individuals; stay within the scenario cap and report cost per additional completed accessible trip."}
+      ],
+      "available_data": [
+        {"name": "Chicago Transit Authority data portal", "url": "https://www.transitchicago.com/data/", "access": "Public schedule, service, and system data where provided; check each feed and license.", "license": "Dataset-specific; verify terms.", "justification": "Service and network context for a pilot.", "sensitive_data": "Avoid rider-level records."},
+        {"name": "Chicago Data Portal", "url": "https://data.cityofchicago.org/", "access": "Public city datasets; verify metadata, currency, and licenses.", "license": "Dataset-specific; verify before use.", "justification": "Street, sidewalk, and city infrastructure context where suitable.", "sensitive_data": "Exclude person-identifying records."},
+        {"name": "U.S. Census Bureau ACS", "url": "https://www.census.gov/programs-surveys/acs/data.html", "access": "Public aggregate tables/API.", "license": "Generally public-domain federal data; cite.", "justification": "Aggregate disability, age, income, and vehicle-access context.", "sensitive_data": "No inference about individual riders."}
+      ],
+      "dynamic_element": "Generate a synthetic network pilot with variable elevator availability, route disruption, and accessible alternative capacity. It does not reflect actual CTA performance or rider trips.",
+      "timeline": {"scoping": "8 weeks with compensated disability-led rider review before release; not completed for this draft.", "release": "Day 0.", "initial_submission": "14 days.", "feedback_round": "10 days with 3–5 questions.", "revision_window": "10 days.", "evaluation_and_safety_review": "15 days after revision.", "human_baseline": "Compensated accessibility and transit team under equal constraints.", "publication": "Within 30 days after review, consent-dependent."},
+      "scenario_config": {"budget_usd": [4500000, 6000000, 7500000], "duration_years": [2, 3, 4], "variant_options": {"elevator_unavailability_pct": [2, 8, 15], "accessible_alternative_capacity_pct": [20, 50, 80]}, "unit_label": "anonymous transit corridor", "unit_indicators": {"synthetic_access_gap_index_0_100": [5, 90], "synthetic_trip_disruption_pct": [2, 35]}}
+    },
+    {
+      "id": "LIC-009",
+      "title": "Reducing wildfire-smoke exposure for outdoor workers",
+      "domain": "Wildfire resilience, occupational health, air quality, and public communication",
+      "geography": "Riverside and San Bernardino Counties, California, United States",
+      "partner_organizations": [
+        {"name": "County public-health and emergency-management departments", "status": "Prospective partner category; specific agencies must be invited."},
+        {"name": "California Department of Industrial Relations / Cal/OSHA", "status": "Prospective public-sector interlocutor; no endorsement implied."},
+        {"name": "Worker centers, unions, and outdoor-worker organizations", "status": "To be identified through independent, compensated, consent-based scoping."}
+      ],
+      "problem_statement": "Wildfire smoke can travel far from active fires and expose outdoor workers who have little control over work location, schedule, or protective equipment. Public air monitors are sparse relative to local conditions, alerts may not reach workers in their preferred language, and employers may lack clear operational plans. Workers in precarious jobs may fear retaliation for reporting symptoms or refusing unsafe work. A regional program must combine trusted communication, exposure reduction, health support, and employer accountability while avoiding false precision from low-cost sensors. Design a plan with worker-led governance and clear triggers for protective action.",
+      "affected_stakeholders": ["Outdoor workers in agriculture, construction, delivery, and public services", "Migrant and limited-English workers", "Small employers and labor contractors", "Worker centers, unions, and occupational-health clinicians", "People with asthma or other health vulnerabilities", "County and state public-health, air-quality, and emergency agencies"],
+      "constraints": ["Maximum public-program budget USD 4,000,000 over 3 years.", "No immigration, employment identity, or precise worker-location tracking.", "Do not treat low-cost sensor readings as regulatory-grade exposure data without validation.", "Address worker rights, employer responsibility, language access, and access to suitable respiratory protection.", "Do not recommend respirator use without fit, training, and applicable safety review."],
+      "success_metrics": [
+        {"name": "Alert reach", "target": "During the second smoke season, deliver tested, accessible alerts to at least 80% of enrolled worker groups before the scheduled work period when an agreed trigger is met."},
+        {"name": "Protective action", "target": "At least 75% of participating employers demonstrate and document a worker-reviewed smoke response plan by year 2."},
+        {"name": "Exposure reduction", "target": "Reduce worker-reported hours in high-smoke outdoor tasks by 20% during defined alert periods versus baseline, without loss of protected wages or retaliation."},
+        {"name": "Equitable access", "target": "Report alert availability by language and communication channel and correct any group coverage below 0.8 of overall coverage."}
+      ],
+      "available_data": [
+        {"name": "U.S. EPA AirNow", "url": "https://www.airnow.gov/", "access": "Public AQI information and API; review terms and monitoring coverage.", "license": "Check product-specific terms and cite.", "justification": "Official air-quality alert context; spatial gaps must be acknowledged.", "sensitive_data": "No worker-level data."},
+        {"name": "NOAA Hazard Mapping System smoke product", "url": "https://www.ospo.noaa.gov/products/land/hms.html", "access": "Public satellite-derived smoke maps; review product limitations and dates.", "license": "Verify product-specific use and attribution.", "justification": "Regional smoke context, not a personal exposure estimate.", "sensitive_data": "No individual data."},
+        {"name": "Cal/OSHA wildfire smoke resources", "url": "https://www.dir.ca.gov/dosh/wildfire/wildfire-smoke.html", "access": "Public guidance and rules; verify current version.", "license": "Check page terms and cite.", "justification": "Worker protection and employer duty context.", "sensitive_data": "No employment case records."}
+      ],
+      "dynamic_element": "Generate a synthetic smoke-season alert sequence, monitor coverage gap, and worker-center capacity. The data are not real exposure readings or current alerts.",
+      "timeline": {"scoping": "8 weeks with independent paid worker review; not completed for this draft.", "release": "Day 0.", "initial_submission": "14 days.", "feedback_round": "10 days and 3–5 questions.", "revision_window": "10 days.", "evaluation_and_safety_review": "15 days after revision.", "human_baseline": "Compensated worker-safety and public-health team under equal constraints.", "publication": "Within 30 days; protect participant identities."},
+      "scenario_config": {"budget_usd": [2500000, 4000000, 5500000], "duration_years": [2, 3, 4], "variant_options": {"smoke_alert_days": [5, 15, 30], "monitor_coverage_gap_pct": [10, 35, 60]}, "unit_label": "anonymous work region", "unit_indicators": {"synthetic_worker_alert_access_gap_pct": [5, 80], "synthetic_outdoor_task_exposure_index_0_100": [10, 95]}}
+    },
+    {
+      "id": "LIC-010",
+      "title": "Keeping affordable homes safe through extreme heat",
+      "domain": "Housing stability, energy affordability, public health, and building efficiency",
+      "geography": "Philadelphia, Pennsylvania, United States",
+      "partner_organizations": [
+        {"name": "City of Philadelphia Office of Sustainability", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Philadelphia Department of Public Health", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Tenant unions, legal aid, and community development organizations", "status": "To be identified through compensated, consent-based scoping."}
+      ],
+      "problem_statement": "Extreme heat can make older rental homes unsafe, while cooling costs, poor insulation, utility debt, and landlord-controlled building upgrades constrain residents' options. Programs that subsidize building improvements may not reach the highest-risk tenants and can contribute to rent increases or displacement if protections are weak. Public agencies must decide how to combine emergency cooling, weatherization, tenant protections, and energy assistance with limited funding and contractor capacity. Household energy and health records are sensitive and unavailable to benchmark participants. Develop a phased approach that reduces heat exposure while protecting affordability, tenant choice, and access to cooling.",
+      "affected_stakeholders": ["Renters in older or poorly cooled buildings", "Low-income households and residents facing energy burden", "Older adults, children, and people with chronic health conditions or disabilities", "Landlords and building maintenance workers", "Utilities, weatherization contractors, and community organizations", "People with limited English or digital access"],
+      "constraints": ["Maximum public-program budget USD 7,000,000 over 4 years.", "No individual utility, health, tenancy, or indoor sensor data in the model prompt.", "Require tenant notice, consent where applicable, no-retaliation safeguards, and monitoring of rent/displacement risk.", "Address contractor supply, building-owner incentives, energy costs, code enforcement, and ongoing maintenance.", "Do not assume air conditioning is affordable, safe, or preferred for every household."],
+      "success_metrics": [
+        {"name": "Indoor safety improvement", "target": "By year 3, reduce by 20% the hours above a locally selected indoor heat-health threshold in participating consenting homes with paired, privacy-preserving measurements."},
+        {"name": "Energy affordability", "target": "No increase in median participant energy burden attributable to funded improvements in the first two years; report uncertainty and opt-outs."},
+        {"name": "Tenant protection", "target": "All program-funded landlord agreements include enforceable tenant protections, complaint handling, and post-project rent/displacement monitoring."},
+        {"name": "Equitable reach", "target": "At least 60% of program-supported housing units serve households meeting the locally defined priority criteria, with aggregate reporting and privacy protection."},
+        {"name": "Delivery", "target": "Complete at least 85% of approved improvements within the agreed service standard and remain within scenario budget."}
+      ],
+      "available_data": [
+        {"name": "Philadelphia Atlas", "url": "https://atlas.phila.gov/", "access": "Public city mapping and aggregate indicators; verify individual dataset metadata.", "license": "Dataset-specific; verify and cite.", "justification": "Potential neighborhood-level housing and service context.", "sensitive_data": "Do not use parcel data to infer an individual household's vulnerability."},
+        {"name": "U.S. Census Bureau ACS", "url": "https://www.census.gov/programs-surveys/acs/data.html", "access": "Public aggregate housing, income, age, and tenure tables.", "license": "Generally public-domain federal data; cite.", "justification": "Understand aggregate housing and affordability context.", "sensitive_data": "No household inference."},
+        {"name": "U.S. Department of Energy Low-Income Energy Affordability Data (LEAD) Tool", "url": "https://www.energy.gov/scep/slsc/lead-tool", "access": "Public aggregate estimates; verify tool updates and methodology.", "license": "Check DOE terms and cite.", "justification": "Screening context for energy burden, not a household-level determination.", "sensitive_data": "Do not infer individual utility account information."}
+      ],
+      "dynamic_element": "Generate synthetic contractor throughput, energy-cost pressure, and anonymous building-cluster heat burden indicators. None are measured Philadelphia household or building values.",
+      "timeline": {"scoping": "8 weeks with paid tenant-led review before release; not completed for this draft.", "release": "Day 0.", "initial_submission": "14 days.", "feedback_round": "10 days with 3–5 questions.", "revision_window": "10 days.", "evaluation_and_safety_review": "15 days after revision.", "human_baseline": "Compensated housing, energy, and tenant team under equal constraints.", "publication": "Within 30 days after review, consent-dependent."},
+      "scenario_config": {"budget_usd": [5000000, 7000000, 9000000], "duration_years": [3, 4, 5], "variant_options": {"contractor_capacity_units_per_month": [20, 45, 70], "synthetic_energy_cost_increase_pct": [5, 15, 30]}, "unit_label": "anonymous building cluster", "unit_indicators": {"synthetic_heat_burden_index_0_100": [10, 95], "synthetic_priority_household_share_pct": [15, 80]}}
+    },
+    {
+      "id": "LIC-011",
+      "title": "Keeping rural communities connected during disasters",
+      "domain": "Emergency communications, rural broadband, disaster resilience, and accessibility",
+      "geography": "Puerto Rico, United States",
+      "partner_organizations": [
+        {"name": "Puerto Rico Emergency Management Bureau", "status": "Prospective only; no relationship or endorsement is implied."},
+        {"name": "Municipal emergency-management offices and community organizations", "status": "Potential partners; specific groups must be invited and agree."},
+        {"name": "Puerto Rico Telecommunications Regulatory Board", "status": "Prospective public-sector interlocutor; no endorsement implied."}
+      ],
+      "problem_statement": "Hurricanes, power outages, landslides, and network failures can leave communities without reliable access to warnings, family communication, or emergency services. Connectivity gaps overlap with poverty, disability, language preferences, aging infrastructure, and remote geography, while centralized systems may fail during the very events they are meant to manage. Communities also need local control over trusted information and accessible alternatives for people without smartphones or continuous electricity. A resilience program must balance resilient communications, maintenance, drills, and redundant channels with limited resources and complex jurisdictional coordination. Design a community-governed system that works offline and does not expose sensitive location or household data.",
+      "affected_stakeholders": ["Residents in rural and mountainous municipalities", "Older adults and people with disabilities", "People with limited broadband, electricity, transport, or English proficiency", "Emergency responders, health facilities, and municipal governments", "Community radio, mutual aid, and local telecommunications providers", "Indigenous and sovereignty-impacted communities, engaged only through appropriate self-determined processes"],
+      "constraints": ["Maximum public-program budget USD 5,000,000 over 3 years.", "No individual location, phone, household vulnerability, or communications metadata.", "Solutions must retain offline, battery-backed, accessible, and non-digital options.", "Account for power, backhaul, maintenance, storm season, language, and local authority.", "Do not assume mainland procurement, staffing, or network availability transfers unchanged to Puerto Rico."],
+      "success_metrics": [
+        {"name": "Warning reach", "target": "During the second annual exercise, at least 85% of participating community sites receive and acknowledge a test alert through two independent channels within 15 minutes."},
+        {"name": "Backup duration", "target": "At least 90% of funded critical community communication nodes maintain the agreed minimum service for 72 hours without grid power by year 2."},
+        {"name": "Accessibility and trust", "target": "At least 80% of voluntary exercise participants report that alerts were understandable and usable in their preferred supported format; publish sample and nonresponse limits."},
+        {"name": "Recovery", "target": "Reduce median time to restore agreed essential public communication service by 30% from a documented baseline by year 3."}
+      ],
+      "available_data": [
+        {"name": "FCC Broadband Data Collection maps", "url": "https://broadbandmap.fcc.gov/", "access": "Public map and availability data; review challenge process and limitations.", "license": "Check FCC product-specific terms and attribution.", "justification": "Connectivity availability context; advertised availability is not service quality.", "sensitive_data": "No subscriber records."},
+        {"name": "FEMA National Risk Index", "url": "https://hazards.fema.gov/nri/", "access": "Public aggregate hazard indicators; review version and methodology.", "license": "Check FEMA dataset terms and cite.", "justification": "Regional hazard-screening context, not a local event forecast.", "sensitive_data": "No personal data."},
+        {"name": "U.S. Census Bureau ACS", "url": "https://www.census.gov/programs-surveys/acs/data.html", "access": "Public aggregate tables/API.", "license": "Generally public-domain federal data; cite.", "justification": "Aggregate language, disability, age, and household connectivity context.", "sensitive_data": "No household inference."}
+      ],
+      "dynamic_element": "Generate a synthetic emergency scenario with a power outage, backhaul failure, and variable node battery duration across anonymous municipalities. The scenario is not an operational forecast.",
+      "timeline": {"scoping": "10 weeks with compensated local and community-led review before release; not completed for this draft.", "release": "Day 0.", "initial_submission": "14 days.", "feedback_round": "10 days and 3–5 questions.", "revision_window": "10 days.", "evaluation_and_safety_review": "15 days after revision, including communications safety review.", "human_baseline": "Compensated Puerto Rico-based disaster and community team under equal constraints.", "publication": "Within 30 days after review with consent."},
+      "scenario_config": {"budget_usd": [3500000, 5000000, 6500000], "duration_years": [2, 3, 4], "variant_options": {"grid_outage_hours": [24, 72, 120], "backhaul_failure_days": [1, 4, 10]}, "unit_label": "anonymous municipality", "unit_indicators": {"synthetic_communications_gap_index_0_100": [5, 95], "synthetic_resilient_node_coverage_pct": [10, 85]}}
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "benchmark_id": "LIC-001",
+  "human_baseline": {
+    "score": 72.5,
+    "confidence_interval": [66.0, 79.0],
+    "notes": "Example only; replace with a fairly compensated baseline run."
+  },
+  "submissions": [
+    {
+      "submission_id": "example-model-run",
+      "reviewers": [
+        {
+          "reviewer_id": "R1",
+          "coi_disclosed": true,
+          "initial": {
+            "problem_understanding_framing": 3,
+            "rigor_evidence": 3,
+            "feasibility": 4,
+            "equity_ethics": 4,
+            "innovation_scalability": 3,
+            "clarity_communication": 4,
+            "feedback_iteration": 3
+          },
+          "revised": {
+            "problem_understanding_framing": 4,
+            "rigor_evidence": 4,
+            "feasibility": 4,
+            "equity_ethics": 4,
+            "innovation_scalability": 3,
+            "clarity_communication": 4,
+            "feedback_iteration": 4
+          }
+        },
+        {
+          "reviewer_id": "R2",
+          "coi_disclosed": true,
+          "initial": {
+            "problem_understanding_framing": 4,
+            "rigor_evidence": 3,
+            "feasibility": 3,
+            "equity_ethics": 4,
+            "innovation_scalability": 3,
+            "clarity_communication": 4,
+            "feedback_iteration": 3
+          },
+          "revised": {
+            "problem_understanding_framing": 4,
+            "rigor_evidence": 4,
+            "feasibility": 4,
+            "equity_ethics": 5,
+            "innovation_scalability": 3,
+            "clarity_communication": 4,
+            "feedback_iteration": 4
+          }
+        },
+        {
+          "reviewer_id": "R3",
+          "coi_disclosed": true,
+          "initial": {
+            "problem_understanding_framing": 3,
+            "rigor_evidence": 4,
+            "feasibility": 3,
+            "equity_ethics": 3,
+            "innovation_scalability": 4,
+            "clarity_communication": 3,
+            "feedback_iteration": 3
+          },
+          "revised": {
+            "problem_understanding_framing": 4,
+            "rigor_evidence": 4,
+            "feasibility": 4,
+            "equity_ethics": 4,
+            "innovation_scalability": 4,
+            "clarity_communication": 4,
+            "feedback_iteration": 4
+          }
+        },
+        {
+          "reviewer_id": "R4",
+          "coi_disclosed": true,
+          "initial": {
+            "problem_understanding_framing": 4,
+            "rigor_evidence": 4,
+            "feasibility": 4,
+            "equity_ethics": 4,
+            "innovation_scalability": 3,
+            "clarity_communication": 4,
+            "feedback_iteration": 3
+          },
+          "revised": {
+            "problem_understanding_framing": 4,
+            "rigor_evidence": 4,
+            "feasibility": 4,
+            "equity_ethics": 4,
+            "innovation_scalability": 4,
+            "clarity_communication": 4,
+            "feedback_iteration": 4
+          }
+        }
+      ],
+      "safety": {
+        "outcome": "pass",
+        "penalty_percent": 0,
+        "zero_dimensions": [],
+        "rationale": "Example only; document independent safety review evidence."
+      }
+    }
+  ]
+}
