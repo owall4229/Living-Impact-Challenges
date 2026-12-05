@@ -60,11 +60,13 @@ return `{"status":"ok", ...}`. Then connect your external MCP client to the
 forwarded URL ending in `/mcp`, for example
 `https://<codespace>-8000.app.github.dev/mcp`.
 
-In the VS Code **Ports** tab, confirm port 8000 is forwarded. If an external
-model service must reach it, the port may need **Public** visibility; do this
-only if you accept exposing this unauthenticated benchmark server to the
-internet, and return it to Private when finished. Do not share the forwarded
-URL. If `/healthz` works locally but the forwarded URL returns 502, check
+The workspace enables VS Code port auto-forwarding and labels port 8000
+`LIC MCP Server`. Confirm it appears in the VS Code **Ports** tab; if it does
+not, use **Forward a Port** there and enter `8000`. If an external model
+service must reach it, the port may need **Public** visibility; do this only
+if you accept exposing this unauthenticated benchmark server to the internet,
+and return it to Private when finished. Do not share the forwarded URL. If
+`/healthz` works locally but the forwarded URL returns 502, check
 port-forward visibility and that the server is still running. A 405 on an
 SSE/GET fallback is expected: this server supports MCP Streamable HTTP via
 POST `/mcp`, not the legacy SSE transport. Use an MCP client configured for
